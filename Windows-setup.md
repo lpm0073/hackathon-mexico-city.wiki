@@ -8,7 +8,9 @@ Download this script:
 
 [pip script](https://bootstrap.pypa.io/get-pip.py)
 
-and run > python get-pip.py
+and run 
+
+> python get-pip.py
 
 Now install virtualenv:
 

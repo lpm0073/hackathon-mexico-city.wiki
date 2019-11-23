@@ -14,7 +14,7 @@ and run
 
 Now install virtualenv:
 
-pip install virtualenv
+> pip install virtualenv
 
 ![env_var](https://user-images.githubusercontent.com/288289/69485588-18b07980-0e07-11ea-9fff-f63a98488858.png)
 
